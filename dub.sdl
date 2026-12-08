@@ -38,6 +38,7 @@ configuration "gui" {
     sourceFiles "source/gui/app.d"
     versions "ThumbelinaGui"
     dependency "dlangui" version="~>0.9.186"
+    dependency "app-essentials" repository="git+https://github.com/dev-centr/app-essentials.git" version="b2efb6c4157d5a69f3e7a8de5c2042338f1320aa"
 }
 
 configuration "unittest" {

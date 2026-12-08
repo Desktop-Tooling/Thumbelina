@@ -4,6 +4,8 @@ All notable functional changes to Thumbelina are listed here.
 
 ## [Unreleased]
 
+Add standardized `Updates & Diagnostics` Settings dialog powered by `app-essentials` (verified GitHub Release update checks/installs, rotating diagnostics logs, redacted debug copy/dump export, external log links) and `.github/workflows/release.yml` emitting `latest.json` (`devcentr.update-feed/v1`).
+
 Normalize the Antora component start page, remove its duplicate self-navigation entry, and add complete page-context metadata to the landing page.
 
 ## [0.3.3] — 2026-09-07
