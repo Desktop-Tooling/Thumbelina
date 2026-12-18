@@ -3,3 +3,4 @@
 * xref:install-engine.adoc[Install engine]
 * xref:cli.adoc[CLI]
 * xref:gui.adoc[GUI]
+* xref:changelog.adoc[Changelog]

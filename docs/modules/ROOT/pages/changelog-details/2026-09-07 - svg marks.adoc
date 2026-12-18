@@ -1,3 +1,7 @@
-# 2026-09-07 — SVG marks
+:hide-page:
+:navtree-parent: changelog.adoc
+= 2026-09-07
+
+== SVG marks
 
 Replaced the weak placeholder SVG with a purpose-drawn Thumbelina mark: petal-boat + USB tip, plus an isolated glyph (no rounded tile) and a mono badge.

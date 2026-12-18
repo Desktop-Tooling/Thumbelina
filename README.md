@@ -100,7 +100,7 @@ Historical Andersen illustrations (US public domain). Attribution: [`assets/publ
 
 ## Changelog
 
-See [CHANGELOG.md](CHANGELOG.md) and [changelog/](changelog/).
+See [docs site](https://desktop-tooling.github.io/docs/thumbelina/0.3.3/changelog/) (source: [`docs/modules/ROOT/pages/changelog.adoc`](docs/modules/ROOT/pages/changelog.adoc)).
 
 ## License
 
